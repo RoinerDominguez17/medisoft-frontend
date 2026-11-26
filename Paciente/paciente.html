@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>formulario</title>
+</head>
+<body>
+    <img src="img/logo_medisoft.png" alt="logo de medisoft" width="250" height="100">
+    <h1>Diligenciar formulario</h1>
+
+    <p>Diligenciar todos los campos<span style="color: red;">*</span></p>
+
+        <form action="">
+            <label for="tipo_documento">Tipo de documento</label>
+            <select name="tipo_documento" id="tipo_documento" required>
+                <option value="TI">Tarjeta de identidad</option>
+                <option value="CC">Cédula de ciudadania</option>
+                <option value="CE">Cédula de extranjería</option>
+                <option value="PP">Pasaporte</option>
+            </select>
+            <br>
+
+            <label for="numero_documento">Número de documento</label>
+            <input type="text" id="numero_documento" name="numero_documento" placeholder="numero documento" required>
+            <br>
+
+            <label for="nombre">Nombres</label>
+            <input type="text" id="primer_nombre" name="primer_nombre" placeholder="primer nombre" required>
+            <input type="text" id="segundo_nombre" name="segundo_nombre" placeholder="segundo nombre">
+            <br>
+
+            <label for="apellido">Apellidos</label>
+            <input type="text" id="primer_apellido" name="primer_apellido" placeholder="primer apellido" required>
+            <input type="text" id="segundo_apellido" name="segundo_apellido" placeholder="segundo apellido" required>
+            <br>
+
+            <label for="correo">Correo</label>
+            <input type="email" id="correo" name="correo" placeholder="correo" required>
+            <br>
+
+            <button type="submit">Guardar</button>
+        </form>
+</body>
+</html>
