@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de pacientes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="encabezado">
+        <img src="logo_medisoft.png" alt="logo de medisoft" width="250" height="100">
+        <h1>REGISTRO DE PACIENTES</h1>
+    </div>
+        <form action="">
+            <label for="tipo_documento" class="subtitulo">Tipo de documento</label>
+            <div>
+                <select name="tipo_documento" id="tipo_documento" required>
+                <option value="TI">Tarjeta de identidad</option>
+                <option value="CC">Cédula de ciudadania</option>
+                <option value="CE">Cédula de extranjería</option>
+                <option value="PP">Pasaporte</option>
+            </select>
+            </div>
+
+            <label for="numero_documento">Número de documento</label>
+            <div>
+                <input type="text" id="numero_documento" name="numero_documento" placeholder="numero documento" required>
+            </div>
+
+            <label for="nombre">Nombres</label>
+            <div>
+                <input type="text" id="primer_nombre" name="primer_nombre" placeholder="primer nombre" required>
+                <input type="text" id="segundo_nombre" name="segundo_nombre" placeholder="segundo nombre">
+            </div>
+
+            <label for="apellido">Apellidos</label>
+            <div>
+                <input type="text" id="primer_apellido" name="primer_apellido" placeholder="primer apellido" required>
+                <input type="text" id="segundo_apellido" name="segundo_apellido" placeholder="segundo apellido" required>
+            </div>
+
+            <label for="sexo">Sexo</label>
+            <div>
+                <select name="sexo" id="sexo" required>
+                <option value="hombre">Hombre</option>
+                <option value="mujer">Mujer</option>
+                <option value="transgenero">Transgénero</option>
+            </select>
+            </div>
+
+            <label for="fecha_nacimiento">Fecha nacimiento</label>
+            <div>
+                <input type="date" id="fecha_nacimiento" name="fecha_nacimiento" required>
+            </div>
+
+            <label for="correo">Correo</label>
+            <div>
+                <input type="email" id="correo" name="correo" placeholder="correo" required>
+            </div>
+
+            <label for="numero_telefono">Telefono</label>
+            <div>
+                <input type="text" id="numero_telefono" name="numero_telefono" placeholder="Telefono">
+            </div>
+
+            <label for="numero_celular">Celular</label>
+            <div>
+                <input type="text" id="numero_celular" name="numero_celular" placeholder="Celular" required>
+            </div>
+
+            <label for="eps">Eps / aseguradora</label>
+            <div>
+                <input type="text" id="eps" name="eps" placeholder="Eps / aseguradora" required>
+            </div>
+            <br>
+
+            <button type="submit">Guardar</button>
+        </form>
+</body>
+</html>
