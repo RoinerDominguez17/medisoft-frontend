@@ -1,7 +1,9 @@
-.encabezado{
-    color: blue;
+div h1{
+    font-size: 20px;
+    color: gray;
 }
 
-.subtitulo{
-    color: red;
+Label{
+    font-size: 17px;
+    color:dodgerblue;
 }
